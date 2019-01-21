@@ -1,27 +1,47 @@
 1. After the recording is stopped, Save the project (Ctrl-S)
-1. Select File -> Close all projects
-1. Select File -> Project Templates -> Tenth Sermon
-1. Enter Title / Verse  in popup window  (from Bulletin)
 
-1. Open the D:\Recordings directory in  Windows Explorer.  
-D:\Recordings\DATE\  
+1. Select File -> Project Templates -> Tenth Sermon Template
 
-1. Find the .WAV file for service  (Liam xxx.wav  or  Pulpit xxx.wav as appropriate)   and drag it into the track area of Reaper
+1. Enter Preacher and Passage in popup window.  If the passage that was actually preached is different from the published passage, use the actual preached passage.  This is internal only; you can be informal with well-known preacher's names.  e.g. "Liam on 1 Samuel 1:1-2"  Note that you will not use a preacher's title anywhere here.  (e.g. use "Liam Goligher", not "Dr. Liam Goligher")
 
-1. Use mouse wheel to zoom in on the sermon (use play to verify)
+1. Find the .wav file for the preacher from D:\Recordings\\{date} {time}\xx-Liam-{date}_{time}.wav and drag it into the blue channel area of Reaper.  It will remain in the blue channel throughout this process. 
+![Drag Here](https://github.com/TenthPres/techConfigs/blob/master/Documentation/Drag%20Screenshot.png?raw=true)
 
-1. Find the start of the sermon click to place vertical red marker and press "S" key to split.
+1. Save the project (ctrl + s) to D:\Edited and type a name similar to those you see there (e.g. 2019 01 31 AM)
 
-1. Find the end of the sermon and press "S" key again. Drag Sermon selection to new track.
+1. Trim down to the sermon.  
+   Do include the scripture reading if it was done by the preacher immediately before the sermon.  
+   Do not include other announcements interjected into the start of the sermon.  Edit them out if necessary.  
+   Some tips for editing:
+   - 'S' key will split the track at either the cursor position or the playback position depending on how you placed the cursor. 
+   - Spacebar is play/stop
+   - 'del' removes unwanted, selected pieces of 
+   - The mouse's scroll wheel will zoom in and out around the cursor (the red line)
+   - The goal is for the sermon to start immediately when the played file starts, but without sounding oddly chopped. 
+   - If two items overlap in the same track (e.g. if you edited out a short bit), a crossfade will be applied automatically. 
 
-1. Add in a fade in curve at the beginning and a fade out at the end (use default curve)
+1. Add fade-in and fade-out curves of 0.5 sec or less to smooth the transitions between playing and not playing. 
 
-1. Ensure the audio waveform is at the left edge of the window
+1. If Liam isn't preaching, or if Liam isn't sounding himself, you may want to adjust the EQ to improve clarity.  Adjust *only* the effect labeled "EQ CHANGE ONLY THIS".  Avoid adjusting this if Liam is preaching and sounds normal. 
 
-1. Save   File-> Save Proj  to "Edited" directory    D:\Edited
+1. Ensure the sermon item starts at the beginning of the timeline.
+   Tip: to move selected item(s), press 'N' and set a time to move the item to (for the start, that'd be 0)
 
-1. Enter a name like:  2019 01 06 AM    (this creates a directory and saves the RPP project file in it)
+1. Save changes (ctrl + s)
 
-1. Then File -> Render   (which creates an MP3 file)  this takes about 3 minutes. Name file in the same manner that other MP3 files are named  (YYYY MM DD xx.mp3) where xx is AM or PM
+1. Render the file.  (ctrl + alt + r) or File -> Render.  Click Render in the dialog box. (Don't adjust settings or change the file name.)  This process will take a few minutes. 
 
-1. Find the MP3 file in Windows Explorer. Right click on the file, select properties, select Details tab, and add appropriate metadata (ID3) tag info - all seven items shown below
+1. Set Metadata.  Find the MP3 file in Windows Explorer. Right click on the file -> Properties -> Details tab. Open the details for another existing file to use as an example. 
+   - Title: {Sermon Title} ({passage})
+   - Contributing Artists: {Preacher}
+   - Album Artist: Tenth Presbyterian Church
+   - Album: "Morning Sermons" or "Evening Sermons" respectively
+   - Year: {current year}
+   - #: {Today is the Nth Sunday of the year}
+   - Genre: Sermon
+   - Composers: {Preacher}
+   - Part of set: {Current Year}
+
+1. Close reaper.  Save changes if it asks. 
+
+1. Leave computer running so files can be automatically uploaded. 
