@@ -1,31 +1,31 @@
-1. After the recording is stopped, Save the project (Ctrl-S)
+1. After the recording is stopped, Save the project (ctrl + s)
 
 1. Select File -> Project Templates -> Tenth Sermon Template
 
 1. Enter Preacher and Passage in popup window.  If the passage that was actually preached is different from the published passage, use the actual preached passage.  This is internal only; you can be informal with well-known preacher's names.  e.g. "Liam on 1 Samuel 1:1-2"  Note that you will not use a preacher's title anywhere here.  (e.g. use "Liam Goligher", not "Dr. Liam Goligher")
 
-1. Find the .wav file for the preacher from D:\Recordings\\{date} {time}\xx-Liam-{date}_{time}.wav and drag it into the blue channel area of Reaper.  It will remain in the blue channel throughout this process. 
+1. Find the .wav file for the preacher from D:\Recordings\\{date} {time}\xx-Liam-{date}_{time}.wav and drag it into the blue channel area of Reaper.  It will remain in the blue channel throughout this process. (The grey channel exists for things like conference talks where someone else, with a different microphone, introduces the speaker or provides closing comments.)
 ![Drag Here](https://github.com/TenthPres/techConfigs/blob/master/Documentation/Drag%20Screenshot.png?raw=true)
 
 1. Save the project (ctrl + s) to D:\Edited and type a name similar to those you see there (e.g. 2019 01 31 AM)
 
 1. Trim down to the sermon.  
-   Do include the scripture reading if it was done by the preacher immediately before the sermon.  
-   Do not include other announcements interjected into the start of the sermon.  Edit them out if necessary.  
+   **Do** include the scripture reading if it was done by the preacher immediately before the sermon.  
+   **Do not** include other announcements interjected into the start of the sermon.  Edit them out if necessary.  
    Some tips for editing:
-   - 'S' key will split the track at either the cursor position or the playback position depending on how you placed the cursor. 
-   - Spacebar is play/stop
-   - 'del' removes unwanted, selected pieces of 
-   - The mouse's scroll wheel will zoom in and out around the cursor (the red line)
+   - 's' key will split the track at either the cursor position or the playback position depending on how you placed the cursor. 
+   - 'Spacebar' is play/stop.
+   - 'del' removes selected pieces of tracks.
+   - The mouse's scroll wheel will zoom in and out around the cursor (the red line).
    - The goal is for the sermon to start immediately when the played file starts, but without sounding oddly chopped. 
    - If two items overlap in the same track (e.g. if you edited out a short bit), a crossfade will be applied automatically. 
 
-1. Add fade-in and fade-out curves of 0.5 sec or less to smooth the transitions between playing and not playing. 
+1. Add fade-in and fade-out curves of 0.5 sec or less to smooth the transitions between playing and not playing at the start and end. 
 
 1. If Liam isn't preaching, or if Liam isn't sounding himself, you may want to adjust the EQ to improve clarity.  Adjust *only* the effect labeled "EQ CHANGE ONLY THIS".  Avoid adjusting this if Liam is preaching and sounds normal. 
 
 1. Ensure the sermon item starts at the beginning of the timeline.
-   Tip: to move selected item(s), press 'N' and set a time to move the item to (for the start, that'd be 0)
+   Tip: to move selected item(s), press 'n' and set a time to move the item to (for the start, that'd be 0)
 
 1. Save changes (ctrl + s)
 
