@@ -1,3 +1,5 @@
+1. Ask Liam (or whoever's preaching) for the topics that should be listed with the sermon online.  [Email them to James.](mailto:jkurtz@tenth.org?subject=Sermon+Topics)
+
 1. After the recording is stopped, Save the project (ctrl + s)
 
 1. Select File -> Project Templates -> Tenth Sermon Template
