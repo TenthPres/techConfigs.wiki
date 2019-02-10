@@ -1,4 +1,4 @@
-1. Ask Liam (or whoever's preaching) for the topics that should be listed with the sermon online.  [Email them to James.](mailto:jkurtz@tenth.org?subject=Sermon+Topics)
+1. Ask Liam (or whoever's preaching) for the topics that should be listed with the sermon online.  [Email them to James immediately after each service.](mailto:jkurtz@tenth.org?subject=Sermon+Topics)  (i.e. Do not wait until the end of the day to email them all.)
 
 1. After the recording is stopped, Save the project (ctrl + s)
 
@@ -34,7 +34,7 @@
 1. Render the file.  (ctrl + alt + r) or File -> Render.  Click Render in the dialog box. (Don't adjust settings or change the file name.)  This process will take a few minutes. 
 
 1. Set Metadata.  Find the MP3 file in Windows Explorer. Right click on the file -> Properties -> Details tab. Open the details for another existing file to use as an example. 
-   - Title: {Sermon Title} ({passage})
+   - Title: {Sermon Title} <span style="background-color: #ff0">({passage})</span>      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **🡄 REMEMBER THE PASSAGE!!!**
    - Contributing Artists: {Preacher}
    - Album Artist: Tenth Presbyterian Church
    - Album: "Morning Sermons" or "Evening Sermons" respectively
