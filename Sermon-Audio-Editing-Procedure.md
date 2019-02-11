@@ -1,4 +1,4 @@
-1. Ask Liam (or whoever's preaching) for the topics that should be listed with the sermon online.  [Email them to James immediately after each service.](mailto:jkurtz@tenth.org?subject=Sermon+Topics)  (i.e. Do not wait until the end of the day to email them all.)
+1. Ask Liam (or whoever's preaching) for the topics that should be listed with the sermon online.  [Email them to James immediately after each service.](mailto:jkurtz@tenth.org?subject=Sermon+Topics)  (i.e. Do not wait until the end of the day to email them all; James posts them online immediately after you edit them.)
 
 1. After the recording is stopped, Save the project (ctrl + s)
 
