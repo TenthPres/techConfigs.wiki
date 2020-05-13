@@ -35,9 +35,13 @@
    - Title: {Sermon Title} <span style="background-color: #ff0">({passage})</span>      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **🡄 REMEMBER THE PASSAGE!!!**
    - Contributing Artists: {Preacher}
    - Album Artist: Tenth Presbyterian Church
-   - Album: "Morning Sermons" or "Evening Sermons" respectively
+   - Album: 
+      - If it's a series, the name of the series.  See previous files for examples. 
+      - If it's not in a series, use "Morning Sermons" or "Evening Sermons" respectively.
    - Year: {current year}
-   - #: {Today is the Nth Sunday of the year}
+   - #: 
+      - If it's in a series: {previous sermon in series + 1}
+      - If it's not a series: {Today is the Nth Sunday of the year}
    - Genre: Sermon
    - Composers: {Preacher}
    - Part of set: {Current Year}
