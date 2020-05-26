@@ -2,7 +2,7 @@ In situations where we livestream a mix entirely separate from any house mix, us
 
 1. Run the "Start Reaper" script on the desktop.  It may notify you that the amplifiers are turned off.  If this is not the desired behavior, turn the amplifiers on using the key switch. 
 
-1. Remap any reaper channels to different physical inputs if necessary.  To do this, right-click on the meter for the channel, and select "Input: Mono" or "Input: Stereo" as appropriate.  Then, choose the Dante rx channels that correspond to the input channel numbers.  
+1. Remap any reaper channels to different physical inputs if necessary.  To do this, right-click on the meter for the channel, and select "Input: Mono" or "Input: Stereo" as appropriate.  Then, choose the Dante rx channels that correspond to the [input channel numbers](Sanctuary-Audio-System-Channel-Numbers).  
 
 ![Select input channel in Reaper](https://raw.githubusercontent.com/TenthPres/techConfigs/master/Documentation/reaperInputScreenshot.png)
 
