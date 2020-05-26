@@ -1,0 +1,15 @@
+In situations where we livestream a mix entirely separate from any house mix, use these instructions. 
+
+1. Run the "Start Reaper" script on the desktop.  It may notify you that the amplifiers are turned off.  If this is not the desired behavior, turn the amplifiers on using the key switch. 
+
+1. Remap any reaper channels to different physical inputs if necessary.  To do this, right-click on the meter for the channel, and select "Input: Mono" or "Input: Stereo" as appropriate.  Then, choose the Dante rx channels that correspond to the input channel numbers.  
+
+![Select input channel in Reaper](https://raw.githubusercontent.com/TenthPres/techConfigs/master/Documentation/reaperInputScreenshot.png)
+
+1. Arm the tracks to be recorded or mixed.  You can arm them either in the mixer or in the track view.  
+
+![Arm Tracks in Reaper](https://github.com/TenthPres/techConfigs/blob/master/Documentation/reaperArmedScreenshot.png?raw=true)
+
+1. Remember to click Record before the service begins.  Note that each armed channel will be recorded separately, as will most of the control adjustments you make. 
+
+1. After each service is recorded, be sure to [edit the sermon audio](Sermon-Audio-Editing-Procedure). 
