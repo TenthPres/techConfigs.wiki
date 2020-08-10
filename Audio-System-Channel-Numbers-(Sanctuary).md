@@ -1,3 +1,5 @@
+These channel numbers apply within the iLive, Dante channels transmitted from the iLive, and Dante channels received by the Audio computer. 
+
 1.	Choir L
 2.	Choir R
 3.	Choir C-L
