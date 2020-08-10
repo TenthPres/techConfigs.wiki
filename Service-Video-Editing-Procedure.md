@@ -6,7 +6,4 @@
 
 1. Save.  Acknowledge that you mean it. 
 
-## Trim and Render Service Video (11am, 6:30pm, and special services only)
-
-## Trim and Render Sermon Video (11am, 6:30pm, and special services only)
-
+We no longer publish full services to other platforms.  Therefore, the YouTube edit is the only one necessary. 
