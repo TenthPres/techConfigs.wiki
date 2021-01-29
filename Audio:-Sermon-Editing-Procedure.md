@@ -4,10 +4,9 @@
 
 1. Enter Preacher and Passage in the popup window.  If the passage that was actually preached is different from the published passage, use the actual preached passage.  This is internal only; you can be informal with well-known preacher's names.  e.g. "Liam on 1 Samuel 1:1-2"  Note that you will not use a preacher's title anywhere here.  (e.g. use "Liam Goligher", not "Dr. Liam Goligher")
 
-1. Find the .wav file for the preacher from D:\Recordings\\{date} {time}\xx-Liam-{date}_{time}.wav and drag it into the blue channel area of Reaper.  It will remain in the blue channel throughout this process. (The grey channel exists for things like conference talks where someone else, with a different microphone, introduces the speaker or provides closing comments.)
-![Drag Here](https://github.com/TenthPres/techConfigs/blob/master/Documentation/Drag%20Screenshot.png?raw=true)
+1. Find the .wav file for the preacher from D:\Recordings\\{date} {time}\xx-Liam-{date}_{time}.wav and drag it into the blue channel area of Reaper.  It will remain in the blue channel throughout this process. (The grey channel exists for things like conference talks where someone else, with a different microphone, introduces the speaker or provides closing comments.)<br />![Drag Here](https://github.com/TenthPres/techConfigs/blob/master/Documentation/Drag%20Screenshot.png?raw=true)
 
-1. Save the project (ctrl + s) to D:\Edited and type a name similar to those you see there (e.g. 2019 01 31 AM).  Ensure the box for "Create subdirectory for project" is checked. 
+1. Save the project (ctrl + s) to Favorites > Edited and type a name similar to those you see there (e.g. 2019 01 31 AM).  Ensure the box for "Create subdirectory for project" is checked, but the box for "Move Files" is NOT checked. <br />![Drag Here](https://github.com/TenthPres/techConfigs/blob/master/Documentation/EditedFilesLocation.png?raw=true)
 
 1. Trim down to the sermon.  
    **Do** include the scripture reading if it was done by the preacher immediately before the sermon.  
