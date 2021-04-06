@@ -5,3 +5,9 @@
 1. Test your inputs.  Work with the other team members, especially whoever is in the audio booth.
 
 1. Mix well!
+
+## Troubleshooting
+
+**If the iLive says that the mixer was not shut down properly,** you can safely dismiss this message.
+
+**If the iLive says that the connection to another component of the mixer has been lost,** restart the surface (Utilities -> Shut Down, then the power button on the back), and also restart the component with the problem using the power button on the back of the unit.  The xDR is in the Catacombs IT closet, and the iDR is in the Control Room rack.
