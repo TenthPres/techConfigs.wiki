@@ -17,9 +17,9 @@ These channel numbers apply within the iLive, Dante channels transmitted from th
 15.	(future)
 16.	(future)
 17.	Pulpit
-18.	Near Pulp 1	
+18.	Near Pulpit	
 19.	Wireless Handheld
-20.	**Wireless Headworn**	
+20.	(future)	
 21.	Piano
 22.	(future)
 23.	(future)
@@ -32,9 +32,13 @@ These channel numbers apply within the iLive, Dante channels transmitted from th
 30.	(future)	
 31.	(future)	
 32.	(future)	
-33.	Surface 1	
-34.	Surface 2	
+33.	MP3 L	
+34.	MP3 R		
 35.	Surface 3	
 36.	Surface 4	
-37.	MP3 L	
-38.	MP3 R	
+37.	Surface 5	
+38.	Surface 6
+39.	**Liam Wireless Headworn**
+40.	Other Wireless Beltpack
+41.	Wireless Handheld Black
+42.	Wireless Handheld White
