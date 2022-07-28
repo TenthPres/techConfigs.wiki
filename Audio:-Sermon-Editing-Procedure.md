@@ -6,7 +6,7 @@
 
 1. Find the .wav file for the preacher from M:\Recordings\\{date} {time}\xx-Liam-{date}_{time}.wav and drag it into the blue channel area of Reaper.  It will remain in the blue channel throughout this process. (The grey channel exists for things like conference talks where someone else, with a different microphone, introduces the speaker or provides closing comments.)<br />![Drag Here](https://github.com/TenthPres/techConfigs/blob/master/Documentation/Drag%20Screenshot.png?raw=true)
 
-1. Save the project (ctrl + s) to Favorites > Edited and type a name similar to those you see there (e.g. 2019 01 31 11AM).  Ensure the box for "Create subdirectory for project" is checked, but the box for "Move Files" is NOT checked. <br />![Drag Here](https://github.com/TenthPres/techConfigs/blob/master/Documentation/EditedFilesLocation.png?raw=true)
+1. Save the project (ctrl + s) to Quick Access > Sermon MP3s (C:\Users\tech\Tenth Presbyterian Church\Control Room - General\Sermon MP3s) and type a name similar to those you see there (e.g. 2019 01 31 11AM).  Ensure the box for "Create subdirectory for project" is checked, but the box for "Move Files" is NOT checked. 
 
 1. Trim down to the sermon.  
    **Do** include the scripture reading if it was done by the preacher immediately before the sermon.  
@@ -28,7 +28,7 @@
 
 1. Save changes (ctrl + s)
 
-1. Render the file.  (ctrl + alt + r) or File -> Render.  Click Render in the dialog box. (Do not adjust settings or change the file name.)  This process will take a few minutes. 
+1. Render the files.  (ctrl + alt + r) or File -> Render.  Click Render in the dialog box. (Do not adjust settings or change the file name.)  This process will take a few minutes. 
 
 1. Set Metadata.  Find the MP3 file in Windows Explorer. Right click on the file -> Properties -> Details tab. Open the details for another existing file to use as an example. 
    - Title: {Sermon Title} <span style="background-color: #ff0">({passage})</span>      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **🡄 REMEMBER THE PASSAGE!!!**
