@@ -18,9 +18,9 @@ These channel numbers apply within the iLive, Dante channels transmitted from th
 16.	(future)
 17.	Pulpit
 18.	Near Pulpit	
-19.	Wireless Handheld
+19.	(future)
 20.	(future)	
-21.	Piano
+21.	**Piano**
 22.	(future)
 23.	(future)
 24.	(future)
