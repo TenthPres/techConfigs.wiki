@@ -38,7 +38,7 @@ These channel numbers apply within the iLive, Dante channels transmitted from th
 36.	Surface 4	
 37.	Surface 5	
 38.	Surface 6
-39.	**Liam Wireless Headworn**
+39.	**Jonny Wireless Beltpack**
 40.	Other Wireless Beltpack
 41.	Wireless Handheld Black
 42.	Wireless Handheld White
