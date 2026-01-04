@@ -1,38 +1,25 @@
-## Responsbilities
+This should be completed at least 15 minutes before the prelude. (Typically 20 minutes before the service start)
 
-The person in the video chair is responsible for:
-* Two computers: Webcast1 and Webcast2.  (Webcast1 is on the left, Webcast2 is on the right.)
-* Three unique streams to a total of five providers:
-  - Primary Stream: Produced in Wirecast with a mixture of cameras.  Sent to:
-    - YouTube
-    - SermonAudio (for both Video and Audio-Only streams)
-    - Recording (for archive and editing into the Sermon-Only form)
-  - Facebook stream: Produced in OBS with a static shot.  Sent only to Facebook.
-  - Phone stream: Produced in OBS and sent only to our 844 phone number.
-
-## Tasks
-
-### Prep
-This should be completed at least 20 minutes before the prelude. 
-
-1.  Run the "Start Wirecast" script on Webcast1.  This will automatically clone the Wirecast Template file, ~insert the YouTube stream key automatically,~ and launch Wirecast. 
-1.  Update the YouTube Key: Go to Output -> Output Settings and under YouTube, change the key to match the one on YouTube Creator Studio.
+## Startup
+1.  Run the "Start Wirecast" script on Webcast1, the top computer.  This will automatically clone the Wirecast Template file, open the YouTube Live Control Room, and launch Wirecast. 
 1.  Start the NDI output: Go to Output -> NDI Output -> Start.
-1.  Turn on all cameras, verify that Graphics feed is being properly received by Webcast1.
-1.  Run the "Start OBS x2" script on Webcast2.  This will automatically start *two* instances of OBS: one for Facebook, and the other for the Phone Livestream.  The Facebook instance will start streaming to Facebook's servers immediately, but Facebook's servers will not make that stream public until 10 minutes before the scheduled service start time.  The Facebook stream should not require any interaction until after the service. 
+1.  Run the "Start OBS" script on Webcast2.  This will automatically start OBS for the phone stream. 
+1.  Be prepared to start the stream 15 minutes before the published service time (e.g. 10:45 for and 11:00 service)
+1.  When the prelude or announcements actually start, start streaming to Phones on OBS.  Do NOT start the phone stream early, as this results in people getting a silent phone call. 
 
-### Launch
-1.  15 minutes before the service start time (at least five minutes before the prelude starts), start recording and streaming on Wirecast. 
-1.  When the prelude actually starts, start streaming to Phones on OBS.  Do NOT start the phone stream early, as this results in people getting a silent phone call. 
+## Service
+Some guidelines for driving the cameras around:
+1.  Congregation views: Only show the congregation in groups, and from behind them.  We don't zoom in on individual congregants. 
+1.  For the Sermon, ALWAYS use Camera 2, preset 2 (for the pulpit) or preset 3 (for the center floor)
 
-### Run
-1.  When steering the cameras, **do not show the congregation**.
-1.  Permitted shots include: those serving on the platform, musicians, and architecture (without congregants).  The pre-loaded still shots of windows and other architectural elements are also acceptable, particularly behind the lyrics during hymns. 
-1.  For pulipt shots, the head of the pulpit mic should be exactly in the center of the shot.
+### Sign Language Translation
+If you have sign-language translation:
+1. Use Camera 1 for the translator. 
+1. Start with preset 4, and then adjust as needed to keep her **and her hands** in the corner frame. 
+1. In Wirecast, on the top layer, click ASL to put it in Preview. 
+1. When you take the next shot (by pressing go), click ASL **again** to put it in preview.  
 
-### Stop & Shutdown
-After the postlude
-1.  Stop streaming and recording on Wirecast.  Close Wirecast. 
-1.  Stop streaming on both OBS instances.  Close OBS. 
-1.  Restart both computers.
-1.  Sign back into the computers, so they're able to automatically upload their files to the archive.
+## Stop & Shutdown
+After the postlude:
+1.  Stop streaming and recording on Wirecast.  Stop the NDI output.  Close Wirecast. 
+1.  Stop streaming on OBS.  Close OBS. 
