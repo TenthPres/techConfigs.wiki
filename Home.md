@@ -4,6 +4,7 @@ This wiki serves as the repository of instructions for our A/V operators.  Follo
 
 - [Livestream Audio Mixing](https://github.com/TenthPres/techConfigs/wiki/Audio:-Livestream-Only-Mixing)
 - [House Audio Mixing](https://github.com/TenthPres/techConfigs/wiki/Audio:-FOH-Mixing)
+- [Recording/Broadcast Audio Mixing](https://github.com/TenthPres/techConfigs/wiki/Audio:-Livestream-Only-Mixing)
 - [Video Webcasting](https://github.com/TenthPres/techConfigs/wiki/Video:-Procedures-for-Webcasting)
 - [Graphics](https://github.com/TenthPres/techConfigs/wiki/Graphics:-Operating-Procedure)
 
