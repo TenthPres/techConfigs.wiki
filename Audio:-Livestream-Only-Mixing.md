@@ -25,6 +25,8 @@ In situations where we livestream a mix entirely separate from any house mix, us
 
 1. Remember to click Record before the service begins.  Note that each armed channel will be recorded separately, as will most of the control adjustments you make. 
 
+1. Be prepared to start the stream 15 minutes before the published service time (e.g. 10:45 for and 11:00 service)
+
 1. On the Loudness meter, make sure the Target is set to -18 LUFS (bottom center of the screen, adjust with the knob) and as you mix, aim to keep the level around -18 LUFS. This includes music and all speaking.  You may need to adjust the level of the control room speakers or headphones to your comfort, but you need to mix a typical value (not just peaks) around -18 LUFS. 
 
 1. After each service is recorded, be sure to [edit the sermon audio](Sermon-Audio-Editing-Procedure). 
