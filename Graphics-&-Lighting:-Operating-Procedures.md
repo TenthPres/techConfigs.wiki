@@ -33,7 +33,7 @@
 
 1. Be prepared to start the stream 15 minutes before the published service time (e.g. 10:45 for and 11:00 service)
 
-1. Pay attention.
+1. Pay attention.  If the slides seem to be wrong, go to a blank slide.  Consider investigating by opening the file in PowerPoint. 
 
 1. After the service, close the program. 
 
