@@ -25,6 +25,8 @@ These instructions apply to _most_ services.  It may NOT apply to special events
 
 1. Reset the mixer by pressing the Reset Everything button. 
 
+1. Turn off the amps using the key switch.
+
 1. Return the mics to their storage locations.  Make sure the wireless mics seat into their chargers correctly. 
 
 ## Troubleshooting
