@@ -16,7 +16,7 @@
       - For the afternoon service, we typically put Plat All at 100%. 
 
 1. Turn off the architectural lighting controls.  You can do this either of two ways:
-   - [From the control webpage](https://github.com/TenthPres/techConfigs/wiki/Graphics-&-Lighting:-Operating-Procedures), go in the Menu go to "Control".  Then click "Activate" on the "OFF" preset. 
+   - [From the control webpage](http://10.20.1.238/), go in the Menu go to "Control".  Then click "Activate" on the "OFF" preset. 
    - Walk over near the music office and press the "Off" button on the wall. 
 
 1. After the service, DO NOT JUST CLOSE ONYX.  Closing Onyx would turn the lights off quickly.  Instead, keep Onyx running and run the "Restart in 20 minutes" script on the desktop. 
