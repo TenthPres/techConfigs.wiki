@@ -43,3 +43,10 @@ These channel numbers apply within the iLive, Dante channels transmitted from th
 41.	Wireless Handheld Black
 42.	Wireless Handheld White
 43.	Translation
+44.	House Mix
+45.	Video L
+46.	Video R
+47.	Audio L
+48.	Audio R
+49.	FH Mix L
+50.	FH Mix R
