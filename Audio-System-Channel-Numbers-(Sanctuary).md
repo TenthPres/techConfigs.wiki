@@ -42,3 +42,4 @@ These channel numbers apply within the iLive, Dante channels transmitted from th
 40.	Other Wireless Beltpack
 41.	Wireless Handheld Black
 42.	Wireless Handheld White
+43.	Translation
